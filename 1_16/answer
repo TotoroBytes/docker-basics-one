@@ -1,0 +1,15 @@
+Application URL:
+https://flask-task-manager-latest-zhzw.onrender.com/tasks
+
+Discussion:
+
+I deployed my Flask Task Manager application to Render using
+my Docker image published on Docker Hub.
+
+I created a new Web Service on Render, selected the existing
+Docker image, configured the service to use the free instance
+and deployed the application.
+
+After deployment, I tested the application through its public
+URL and verified that its main features work, including adding,
+completing, and deleting tasks.
